@@ -21,7 +21,7 @@ Both register the same component, so levels work with either. Use one of them, n
 { "guid": "", "type": "EType::Native", "path": "bin/win_x64/MeldDecal.dll" }
 ```
 
-The zip of a [release](https://github.com/z060142/CRYENGINE-Meld-Decal-plugin/releases) holds just these two folders.
+The zip of a [release](https://github.com/z060142/CRYENGINE-Meld-Decal-plugin/releases) holds these two folders and the license.
 
 ## Build
 
